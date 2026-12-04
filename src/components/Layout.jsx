@@ -5,8 +5,9 @@ import "../App.css";
 export default function Layout({ children }) {
   return (
     <>
+      <a className="skip-link" href="#contenu">Aller au contenu</a>
       <Header />
-      <main>{children}</main>
+      <main id="contenu" tabIndex="-1">{children}</main>
       <Footer />
     </>
   );

@@ -19,6 +19,7 @@
   max-width: 36rem;
   height: auto;
   margin-top: 2rem;
+  border-radius: var(--corner);
 }
 
 .journey-row {

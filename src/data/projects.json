@@ -1,0 +1,212 @@
+[
+  {
+    "number": "10",
+    "title": "La Hanse",
+    "category": "personnel",
+    "type": "Projet personnel · Associée et CTO · 2026",
+    "image": "/images/projects/lahanse.webp",
+    "description": "Une place de marché des ventes aux enchères qui réunit maisons de vente et enchérisseurs sur une seule interface. J’en suis associée et CTO.",
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Supabase",
+      "Vercel"
+    ],
+    "details": {
+      "Objectifs": "Réunir sur une seule plateforme les maisons de vente aux enchères et les enchérisseurs, partout en France.",
+      "Réalisations": "Mise en place du projet Next.js et de Supabase, design system, page d’accueil, pages dédiées aux maisons de vente et aux enchérisseurs, page À propos, formulaires de contact enregistrés en base avec envoi d’emails, et tableau de bord d’administration.",
+      "Compétences": "Next.js 16 avec l’App Router, TypeScript, Supabase (base de données et sécurisation des tables), déploiement sur Vercel, choix techniques et architecture en tant que CTO.",
+      "Perspectives": "Développer la place de marché elle-même : comptes, enchères en direct, ordres d’achat et paiements."
+    }
+  },
+  {
+    "number": "05",
+    "title": "Studio Lab",
+    "category": "alternance",
+    "type": "Alternance · Depuis septembre 2025",
+    "description": "Studio Lab est une agence de communication 360° basée à Bordeaux. En alternance, je développe les sites de ses clients, principalement en e-commerce, et je travaille sur le site de l’agence.",
+    "tags": [
+      "Next.js",
+      "Sanity",
+      "GSAP",
+      "Astro",
+      "Directus",
+      "Shopify"
+    ],
+    "details": {
+      "Objectifs": "Livrer des sites conformes aux maquettes Figma et faciles à gérer pour l’agence et ses clients.",
+      "Réalisations": "Sur le site de l’agence (Next.js et Sanity) : page Studio photo, page événement Point of View, page Studio 70, landing page Hospitality et vidéo showreel en page d’accueil. Depuis octobre 2026, refonte du site en Astro avec un nouveau design system et des contenus récupérés depuis le CMS Directus. Les sites clients sont présentés à part.",
+      "Compétences": "Intégration multi-CMS (Sanity, Directus, Shopify), e-commerce headless, design system, animations GSAP, maintenance et suivi des retours clients.",
+      "Perspectives": "Terminer la refonte du site de l’agence, mesurer les performances des sites et documenter le design system de Fhore."
+    }
+  },
+  {
+    "number": "06",
+    "title": "Fhore",
+    "category": "alternance",
+    "type": "Site client · Studio Lab · 2026",
+    "image": "/images/projects/fhore.webp",
+    "description": "Boutique Shopify headless de la méthode Fhore : formations de Pilates, cours et studio à Arcangues. J’ai développé une grande partie du site, de la page d’accueil à l’espace client.",
+    "href": "https://fhore.fr",
+    "tags": [
+      "Shopify Hydrogen",
+      "React Router",
+      "TypeScript",
+      "GraphQL",
+      "Framer Motion"
+    ],
+    "details": {
+      "Objectifs": "Présenter la méthode et vendre les formations de Pilates en ligne, avec un parcours de réservation et de paiement adapté aux sessions de formation.",
+      "Réalisations": "Page d’accueil avec vidéo en hero et version mobile dédiée, pages formations, clubs, contact et articles, pré-checkout avec acompte de 50 %, espace client avec les formations suivies et les dates de session, formulaire de demande, newsletter et pop-up événement.",
+      "Compétences": "Shopify Hydrogen et Storefront API, React Router 7 en routage manuel, intégration responsive à partir de maquettes, SEO (sitemap, Open Graph, canonical), reCAPTCHA et Content Security Policy.",
+      "Perspectives": "Ouvrir le module Mastery, annoncé comme bientôt disponible, et remettre en ligne la pop-up événement."
+    },
+    "featured": true
+  },
+  {
+    "number": "08",
+    "title": "Efflorescence",
+    "category": "alternance",
+    "type": "Site client · Studio Lab · 2026",
+    "image": "/images/projects/efflo.webp",
+    "description": "Boutique en ligne d’une fleuriste artisanale à Bordeaux : bouquets, livraison locale et offre mariage.",
+    "href": "https://studio-efflorescence.com",
+    "tags": [
+      "Shopify Hydrogen",
+      "React Router",
+      "TypeScript",
+      "GraphQL",
+      "Google Analytics 4"
+    ],
+    "details": {
+      "Objectifs": "Permettre de commander des bouquets en ligne, avec la livraison à Bordeaux et sur le bassin d’Arcachon, et présenter l’offre mariage.",
+      "Réalisations": "Pages collections avec filtres et tri, pages produits, livraisons par zone, types de fleurs, occasions, partenaires, page wedding design, blog, panier en tiroir, bannières et effets de parallaxe, pages légales et de rétractation.",
+      "Compétences": "Shopify Hydrogen et GraphQL, metafields, responsive mobile et tablette, SEO (meta, URL), consentement RGPD et Google Analytics 4.",
+      "Perspectives": "Suivre les performances du site dans le temps avec Lighthouse CI, déjà configuré dans le projet."
+    }
+  },
+  {
+    "number": "09",
+    "title": "The French Method",
+    "category": "alternance",
+    "type": "Site client · Studio Lab · 2026",
+    "image": "/images/projects/tfm.webp",
+    "description": "Site d’un salon spécialisé dans le drainage lymphatique : réservation de soins et vente de formations certifiées Qualiopi.",
+    "href": "https://thefrench-method.com",
+    "tags": [
+      "Shopify Hydrogen",
+      "React Router",
+      "TypeScript",
+      "Google Places API"
+    ],
+    "details": {
+      "Objectifs": "Présenter les soins du salon et vendre des formations au drainage lymphatique dans plusieurs villes.",
+      "Réalisations": "Pages soins et formations par ville, pré-checkout et page de confirmation, avis Google dynamiques via l’API Google Places, FAQ et avant/après pilotés par les metaobjects Shopify, intégration de Calendly et Planity, badge Qualiopi, pop-up Black Friday et SEO local avec données structurées LocalBusiness.",
+      "Compétences": "Shopify Hydrogen, metafields et metaobjects, API Google Places, CSS mobile-first, accessibilité et optimisation des images, reCAPTCHA v3.",
+      "Perspectives": "Mesurer l’effet du SEO local sur les réservations du salon."
+    }
+  },
+  {
+    "number": "07",
+    "title": "Kosmoteros",
+    "category": "alternance",
+    "type": "Site client · Studio Lab · 2026",
+    "image": "/images/projects/kosmo.webp",
+    "description": "Boutique de soins de la peau bilingue français et anglais, construite avec Shopify Hydrogen, avec un diagnostic de peau en ligne.",
+    "href": "https://kosmoteros.fr",
+    "tags": [
+      "Shopify Hydrogen",
+      "React Router",
+      "TypeScript",
+      "Tailwind CSS",
+      "GraphQL"
+    ],
+    "details": {
+      "Objectifs": "Proposer une boutique bilingue fidèle à l’identité de la marque, avec un diagnostic qui oriente vers les bons produits.",
+      "Réalisations": "Menu mobile, badges produits pilotés par metafields, refonte de la page La Maison, version anglaise complète (URL, traductions, parcours compte), diagnostic de peau, balises canonical et meta descriptions bilingues, chat en ligne Tawk.to.",
+      "Compétences": "Shopify Hydrogen, internationalisation français et anglais, metafields Shopify, Tailwind CSS v4, SEO multilingue, Content Security Policy, travail en pull requests avec l’équipe.",
+      "Perspectives": "Enrichir les contenus de la version anglaise et suivre le référencement des deux langues."
+    },
+    "featured": true
+  },
+  {
+    "number": "02",
+    "title": "Calculateur scientifique",
+    "category": "stage",
+    "type": "Application web · Inside Therapeutics",
+    "image": "/images/projects/inside.webp",
+    "description": "Pendant mon stage chez Inside Therapeutics, j’ai développé un calculateur en ligne pour aider les chercheurs à préparer leurs formulations RNA-LNP.",
+    "href": "https://insidetx.com/resources/lnp-formulation-design-calculator/",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "WordPress"
+    ],
+    "details": {
+      "Objectifs": "Remplacer des calculs manuels par un outil utilisable directement sur le site de l’entreprise.",
+      "Réalisations": "Calculs et conversions d’unités, plusieurs modes de saisie, alertes, export des résultats et partage par lien prérempli. Le calculateur est en production et utilisé par les chercheurs et les clients de l’entreprise.",
+      "Compétences": "JavaScript natif, intégration dans WordPress, travail avec le Head of Design et les chercheurs, suivi avec GitHub et Trello.",
+      "Perspectives": "Ajouter des tests automatisés sur les calculs et un historique des formulations."
+    }
+  },
+  {
+    "number": "04",
+    "title": "Nina Carducci",
+    "category": "formation",
+    "type": "Formation · SEO et performance",
+    "description": "Optimisation du site d’une photographe bordelaise : audit, correction de la galerie et amélioration du référencement, de la performance et de l’accessibilité.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "jQuery",
+      "Lighthouse"
+    ],
+    "details": {
+      "Objectifs": "Améliorer le référencement, la performance et l’accessibilité du site d’une photographe, et corriger sa galerie.",
+      "Réalisations": "Audit Lighthouse, minification, structure sémantique, contrastes et données structurées testées dans les résultats enrichis de Google. Scores Lighthouse après optimisation : performance 99, accessibilité 91, bonnes pratiques 100 et SEO 100.",
+      "Compétences": "Images WebP, chargement différé, minification, métadonnées et données structurées JSON-LD.",
+      "Perspectives": "Améliorer encore l’accessibilité et remplacer jQuery par du JavaScript natif."
+    }
+  },
+  {
+    "number": "03",
+    "title": "Kaza",
+    "category": "formation",
+    "type": "Formation · Application React",
+    "description": "Une plateforme de location entre particuliers développée en React à partir de maquettes Figma, sur desktop et mobile.",
+    "tags": [
+      "React",
+      "Vite",
+      "React Router",
+      "SCSS"
+    ],
+    "details": {
+      "Objectifs": "Construire une application monopage responsive avec des composants réutilisables et un routage complet.",
+      "Réalisations": "Une navigation sans rechargement et une interface adaptée aux différents écrans.",
+      "Compétences": "Découpage en composants, routes dynamiques, page 404 et gestion de l’état local avec les hooks React.",
+      "Perspectives": "Remplacer le fichier JSON par une API, ajouter des tests unitaires et réaliser un audit d’accessibilité."
+    }
+  },
+  {
+    "number": "01",
+    "title": "Task It",
+    "category": "formation",
+    "type": "Application Ruby on Rails · 2024",
+    "video": "/video/taskit.mp4",
+    "description": "Une application imaginée pour numériser des listes manuscrites et des rendez-vous. J’ai travaillé sur l’intégration de l’API OpenAI, le traitement asynchrone avec Active Jobs et l’affichage en temps réel avec Turbo Streams.",
+    "tags": [
+      "Ruby on Rails",
+      "OpenAI",
+      "Turbo"
+    ],
+    "details": {
+      "Objectifs": "Numériser des listes manuscrites et des rendez-vous à partir d’une image, pour les retrouver dans une application.",
+      "Réalisations": "Intégration de l’API OpenAI pour lire les images, traitement en arrière-plan avec Active Job et Solid Queue, et affichage des résultats en temps réel avec Turbo Streams.",
+      "Compétences": "Ruby on Rails 7, PostgreSQL, Hotwire (Turbo et Stimulus), API OpenAI et stockage d’images avec Cloudinary.",
+      "Perspectives": "Ajouter des tests automatisés et déployer une version publique de l’application."
+    }
+  }
+]

@@ -1,5 +1,5 @@
 #root {
-  overflow: hidden;
+  overflow-x: clip;
 }
 h1, h2, h3, h4, h5, h6 {
   margin-top: 0;
@@ -17,6 +17,10 @@ body, body .intro, body .projects-section, body .stack-banner, body .footer, bod
 .projects-kicker {
   color: var(--ink-muted);
   font-size: .8rem;
-  letter-spacing: .04em;
+}
+
+.archive-index p,
+.archive-index-group > span,
+.project-card-topline {
   text-transform: uppercase;
 }

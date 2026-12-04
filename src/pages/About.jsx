@@ -12,7 +12,7 @@ const timeline = [
 
 export default function About() {
   return (
-    <main className="about-page">
+    <div className="about-page">
       <section className="about-lead">
         <div><p className="projects-kicker">Parcours / Bordeaux</p><h1>À propos<br /><em>de moi.</em></h1>
           <p>Je suis Morgane Bourdillon, développeuse front-end orientée produit. J’intègre des interfaces fidèles aux maquettes, attentives à l’expérience utilisateur et à la cohérence du design system.</p>
@@ -21,8 +21,8 @@ export default function About() {
         <img src={Photo} alt="Portrait de Morgane Bourdillon" />
       </section>
       <section className="about-journey"><h2>Mon parcours</h2><div>{timeline.map(([date, text]) => <div className="journey-row" key={date}><span>{date}</span><p>{text}</p></div>)}</div></section>
-      <section className="about-approach"><h2>Ma façon de travailler</h2><div><p>Je suis minutieuse dans l’intégration des maquettes et attentive au SEO et à l’accessibilité dès le début d’un projet. Je travaille avec rigueur et je tiens les délais.</p><p>Je souhaite évoluer vers un profil hybride entre développement et produit, avec davantage de gestion de projet et de transmission.</p><h3>Formation</h3><p>Le Wagon — titre RNCP niveau 6, 2024<br />OpenClassrooms — Intégrateur web, en cours</p></div></section>
-    </main>
+      <section className="about-approach"><h2>Ma façon de travailler</h2><div><p>Je suis minutieuse dans l’intégration des maquettes et attentive au SEO et à l’accessibilité dès le début d’un projet. Je travaille avec rigueur et je tiens les délais.</p><p>Je souhaite évoluer vers un profil hybride entre développement et produit, avec davantage de gestion de projet et de transmission.</p><h3>Formation</h3><p>Le Wagon : titre RNCP niveau 6, 2024<br />OpenClassrooms : Intégrateur web, en cours</p></div></section>
+    </div>
   );
 }
 import "./About.css";
