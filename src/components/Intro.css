@@ -1,30 +1,110 @@
 .projects-heading h2 em {
   color: var(--olive);
-  font-weight: 600;
-}
-.text-link {
-  display: inline-flex;
-  align-items: center;
-  gap: .45rem;
-  font-size: .75rem;
-  font-weight: 700;
-  letter-spacing: .08em;
-  text-decoration: none;
-  text-transform: uppercase;
-}
-.text-link {
-  padding-bottom: .22rem;
-  border-bottom: 1px solid var(--olive);
-  color: inherit;
-  transition: color .2s ease, border-color .2s ease;
-}
-.text-link:hover {
-  color: var(--olive);
-  border-color: currentColor;
-}
-.projects-heading h2 em {
   font-weight: 400;
 }
-.text-link {
-  font-weight: 500;
+
+/* À propos (accueil), planche éditoriale :
+   barre de petits libellés, photos en haut, mot géant qui chevauche les photos,
+   puis petits blocs de texte répartis sur la grille */
+/* Photos : trois cadrages du même portrait */
+.intro-photo {
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  background: var(--surface-subtle);
+}
+.intro-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.intro-photo-face {
+  grid-column: 1 / span 2;
+}
+.intro-photo-face img {
+  object-position: 44% 30%;
+  transform: scale(2.4);
+  transform-origin: 43% 28%;
+}
+.intro-photo-full {
+  grid-column: 7 / span 3;
+}
+.intro-photo-full img {
+  object-position: 47% 50%;
+}
+.intro-photo-hands {
+  grid-column: 10 / span 3;
+}
+.intro-photo-hands img {
+  object-position: 55% 60%;
+  transform: scale(2);
+  transform-origin: 56% 64%;
+}
+
+.intro-facts {
+  grid-column: 3 / span 3;
+  margin: 0;
+}
+.intro-facts div {
+  margin-bottom: .9rem;
+}
+.intro-facts dt {
+  color: var(--ink-muted);
+  font-size: .7rem;
+  text-transform: uppercase;
+}
+.intro-facts dd {
+  margin: 0;
+}
+
+/* Mot géant en serif, posé à cheval sur le bas des photos */
+.intro-title {
+  position: relative;
+  z-index: 1;
+  margin: -0.42em 0 0 -0.04em;
+}
+
+.intro-bottom {
+  align-items: end;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+.intro-bottom p {
+  margin: 0;
+}
+.intro-motto {
+  grid-column: 1 / span 4;
+}
+.intro-bottom p:nth-child(2) {
+  grid-column: 5 / span 3;
+}
+.intro-bottom p:nth-child(3) {
+  grid-column: 8 / span 3;
+}
+.intro-links {
+  grid-column: 11 / span 2;
+}
+
+@media (max-width: 900px) {
+  .intro-photo-face {
+    grid-column: 1 / span 4;
+  }
+  .intro-facts {
+    grid-column: 6 / -1;
+  }
+  .intro-photo-full {
+    grid-column: 1 / span 7;
+    margin-top: 1.5rem;
+  }
+  .intro-photo-hands {
+    grid-column: 8 / -1;
+    margin-top: 1.5rem;
+  }
+  .intro-motto,
+  .intro-bottom p:nth-child(2),
+  .intro-bottom p:nth-child(3),
+  .intro-links {
+    grid-column: 1 / -1;
+    margin-bottom: 1.5rem;
+  }
 }

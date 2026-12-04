@@ -2,18 +2,15 @@
   position: relative;
   min-height: min(880px, 100svh);
   margin: 1rem 4% 4rem;
-  border: 1px solid var(--olive);
+  border-radius: var(--corner);
   overflow: hidden;
 }
 
+/* h1 de l'accueil, dans la barre du bas : même rendu que les autres libellés */
 .hero-location {
-  position: absolute;
-  z-index: 1;
-  top: 6rem;
-  left: 3%;
   margin: 0;
-  font-size: .75rem;
-  line-height: 1.5;
+  font: inherit;
+  text-transform: inherit;
 }
 
 .hero-portrait {
@@ -61,6 +58,19 @@
   right: 25%;
 }
 
+/* Barre de libellés en pied de photo, même grille que les sections (.edito-bar) */
+.hero-bar {
+  position: absolute;
+  z-index: 1;
+  right: 3%;
+  bottom: 1.5rem;
+  left: 3%;
+  margin: 0;
+  padding-top: .7rem;
+  border-top: 1px solid var(--coffee);
+  color: var(--coffee);
+}
+
 .hero-label span {
   display: block;
   color: var(--olive);
@@ -75,11 +85,6 @@
 
   .hero-portrait-image {
     object-position: 48% center;
-  }
-
-  .hero-location {
-    top: 5rem;
-    left: 1rem;
   }
 
   .hero-label-dev {

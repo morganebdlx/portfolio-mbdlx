@@ -1,58 +1,71 @@
-.stack-banner {
-  position: relative;
-  padding: clamp(5rem, 10vw, 9rem) max(7vw, 2rem);
-  overflow: hidden;
-  background: var(--white);
-  color: var(--coffee);
+/* Compétences (accueil) : barre, mot géant, puis phrase et liste numérotée */
+.skills-intro {
+  grid-column: 1 / span 4;
 }
-.stack-banner h2 {
-  position: relative;
-  z-index: 1;
-  max-width: 38rem;
-  margin-bottom: 3.5rem;
-  color: var(--coffee);
-  font-size: clamp(2.8rem, 6vw, 6rem);
-  letter-spacing: -.07em;
-}
-.stack-banner {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0 5rem;
-  border-top: 1px solid var(--line);
-}
-.stack-banner h2 {
-  grid-row: 1 / span 4;
-  font-size: clamp(3rem, 6vw, 6rem);
-}
-@media (max-width: 700px) {
-  .stack-banner {
-    grid-template-columns: 1fr;
-    gap: 0;
-  }
-  .stack-banner h2 {
-    grid-row: auto;
-  }
-}
-.stack-banner {
-  border: 0;
-}
-.stack-banner > div:first-child p {
-  max-width: 22rem;
+.skills-intro p:last-child {
+  max-width: 16rem;
+  margin: 1rem 0 0;
   color: var(--ink-muted);
 }
+
+.skills-list {
+  grid-column: 6 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(.75rem, 1.5vw, 1.25rem);
+}
 .skill-row {
-  padding: 1rem 0;
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  padding: .55rem 0 .7rem;
+  align-content: start;
+  border-top: 1px solid var(--line);
+}
+.skill-number {
+  grid-row: 1 / span 2;
+  color: var(--ink-muted);
+  font-size: .7rem;
 }
 .skill-row h3 {
-  margin: 0 0 .4rem;
+  margin: 0 0 0.2rem;
   color: var(--olive);
   font-family: var(--font-body);
-  font-size: .8rem;
-  font-weight: 500;
+  font-size: 1rem;
+  font-weight: 300;
   text-transform: uppercase;
-  letter-spacing: .08em;
+  letter-spacing: -0.04em;
 }
 .skill-row p {
   margin: 0;
   font-size: 1rem;
+}
+
+/* Mot rogné (.edito-crop) : le plus long, d'où une taille plus petite */
+.skills-crop {
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+}
+/* Section plus serrée que les autres : moins d'air au-dessus et en dessous */
+.stack-banner.edito-section {
+  padding: clamp(3rem, 5vw, 4.5rem) 0;
+}
+.stack-banner .edito-bar {
+  margin-bottom: clamp(1rem, 2vw, 1.5rem);
+}
+.skills-title {
+  font-size: 20.5vw;
+}
+
+@media (max-width: 900px) {
+  .skills-intro,
+  .skills-list {
+    grid-column: 1 / -1;
+  }
+  .skills-intro {
+    margin-bottom: 2.5rem;
+  }
+}
+@media (max-width: 600px) {
+  .skills-list {
+    grid-template-columns: 1fr;
+  }
 }

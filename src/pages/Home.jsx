@@ -1,21 +1,47 @@
-import StackBanner from "../components/StackBanner";
-import Intro from "../components/Intro";
-import Hero from "../components/Hero";
 import { Link } from "react-router-dom";
+import Hero from "../components/Hero";
+import Intro from "../components/Intro";
+import StackBanner from "../components/StackBanner";
+import FeaturedProjectTile from "../components/FeaturedProjectTile";
+import projects from "../data/projects.json";
 import "./Home.css";
-import taskItDemo from "../assets/video/taskit.mp4";
 
-export default function Home() {
+const featuredProjects = projects.filter((project) => project.featured);
+
+function Home() {
   return (
-    <main>
+    <>
       <Hero />
       <Intro />
-      <section className="home-projects">
-        <div className="home-projects-heading"><p className="home-projects-label">Portfolio / Réalisations</p><h2>Projets<br /><em>sélectionnés.</em></h2><Link className="home-projects-all" to="/projets">Tous les projets</Link></div>
-        <Link className="home-project-feature" to="/projets#projet-01"><video src={taskItDemo} muted playsInline preload="metadata" aria-hidden="true" /><span>Task It <small>Application web · Ruby on Rails</small></span></Link>
-        <Link className="home-project-calculator" to="/projets#projet-02"><span>Calculateur<br /><em>scientifique</em></span><small>Application web · JavaScript</small></Link>
+      <section className="home-projects edito-section" aria-labelledby="home-projects-title">
+        <div className="edito-bar">
+          <span>Portfolio</span>
+          <span>Réalisations</span>
+          <span>Sélection</span>
+          <span>{featuredProjects.length} projets</span>
+        </div>
+
+        <div className="edito-crop">
+          <h2 id="home-projects-title" className="home-projects-title edito-title">Projets</h2>
+        </div>
+
+        <div className="home-projects-tiles edito-grid">
+          {featuredProjects.map((project) => (
+            <FeaturedProjectTile key={project.number} project={project} />
+          ))}
+        </div>
+
+        <div className="home-projects-bottom edito-grid">
+          <p className="home-projects-motto edito-motto">Projets<br />sélectionnés.</p>
+          <p className="home-projects-text">Une sélection de projets web, réalisés en formation et en entreprise.</p>
+          <div className="home-projects-links edito-links">
+            <Link to="/projets">Tous les projets</Link>
+          </div>
+        </div>
       </section>
       <StackBanner />
-    </main>
+    </>
   );
 }
+
+export default Home;

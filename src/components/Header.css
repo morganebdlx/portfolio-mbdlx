@@ -1,3 +1,5 @@
+/* En-tête posé sur le hero : signature manuscrite à gauche,
+   navigation en petites capitales à droite, comme la barre des planches */
 .header {
   position: absolute;
   top: 0;
@@ -5,31 +7,39 @@
   width: 100%;
 }
 
+/* Même barre que les sections (.edito-bar, 4 colonnes) :
+   signature dans la 1re colonne, navigation sur les deux dernières */
 .header-content {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
+  align-items: baseline;
+  margin: 0;
   padding: 2.5rem 7%;
+  color: var(--coffee);
+}
+.header-content .nav-menu {
+  grid-column: 3 / -1;
 }
 
 .logo-content {
+  grid-column: 1 / span 2;
+  justify-self: start;
   color: var(--coffee);
+  text-transform: none;
+  white-space: nowrap;
+  font-family: var(--font-handwritten);
   font-size: 2rem;
-  font-weight: 500;
   letter-spacing: -0.04em;
   text-decoration: none;
-  font-family: var(--font-handwritten);
 }
 
 .nav-menu ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: clamp(1rem, 3vw, 3rem);
+  gap: clamp(1.25rem, 3vw, 3rem);
   margin: 0;
   padding: 0;
   list-style: none;
+  align-items: baseline;
 }
 
 .nav-menu a,
@@ -40,33 +50,34 @@
   color: var(--coffee);
   cursor: pointer;
   font: inherit;
-  font-size: 1rem;
+  line-height: 1.45;
   text-decoration: none;
+  text-transform: inherit;
+  text-underline-offset: 3px;
 }
 
+/* Page en cours soulignée, les autres au survol */
 .nav-menu a:hover,
-.nav-menu button:hover {
-  color: var(--olive);
+.nav-menu button:hover,
+.nav-menu a[aria-current="page"] {
   text-decoration: underline;
 }
 
 @media (max-width: 480px) {
   .header-content {
     align-items: flex-start;
-    padding: 2rem 2rem;
+    padding: 2rem;
   }
-
+  .header-content .nav-menu {
+    grid-column: 2;
+  }
   .logo-content {
+    grid-column: 1;
     max-width: 7rem;
     line-height: 1.2;
+    white-space: normal;
   }
-
   .nav-menu ul {
     gap: 0.75rem;
-  }
-
-  .nav-menu a,
-  .nav-menu button {
-    font-size: 0.75rem;
   }
 }

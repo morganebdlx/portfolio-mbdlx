@@ -1,17 +1,22 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Text:ital@0;1&family=Nothing+You+Could+Do&display=swap');
 :root {
-  --olive: #a21212;
-  --sand: #efddc6;
-  --coffee: #301207;
+  /* Palette monochrome : encre, gris et blanc cassé (les noms des variables sont historiques) */
+  --olive: #111111;
+  --sand: #ecebe7;
+  --coffee: #111111;
   --white: #ffffff;
-  --ink-muted: #513225;
-  --line: rgba(34, 22, 18, 0.24);
-  --surface-muted: #f4f3f0;
+  --ink-muted: #6b6b6b;
+  --line: rgba(17, 17, 17, 0.16);
   --surface-subtle: #ecebe7;
-  --tag-border: rgba(125, 140, 105, .5);
-  --overlay: rgba(76, 30, 13, .65);
-  --shadow-card: 0 12px 30px rgba(76, 30, 13, .09);
-  --shadow-modal: 0 18px 45px rgba(76, 30, 13, .25);
+  --overlay: rgba(17, 17, 17, .85);
+  --glass: rgba(255, 255, 255, .12);
+  --shadow-modal: 0 1.5rem 3rem rgba(17, 17, 17, .25);
+
+  /* Coins droits partout, dans l'esprit éditorial */
+  --radius: 0;
+  --radius-small: 0;
+  --corner: 0;
+  --corner-small: 0;
   --font-display: "DM Serif Text", Georgia, serif;
   --font-body: "DM Sans", Arial, sans-serif;
   --font-handwritten: "Nothing You Could Do", cursive;
@@ -47,4 +52,154 @@ button {
 ::selection {
   background: var(--olive);
   color: var(--white);
+}
+
+/* ---------- Composants du design system ---------- */
+
+/* Lien texte souligné */
+.text-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--olive);
+  text-underline-offset: 4px;
+}
+.text-link:hover {
+  color: var(--olive);
+}
+
+/* Bouton arrondi noir, gris au survol */
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .8rem 1.5rem;
+  border: 0;
+  border-radius: 0;
+  background: var(--coffee);
+  color: var(--white);
+  font-size: .95rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .2s ease;
+}
+.button:hover {
+  background: var(--ink-muted);
+}
+
+/* Pastille (tags, infos courtes) */
+.chip {
+  display: inline-block;
+  padding: .35rem .8rem;
+  border-radius: 0;
+  background: var(--sand);
+  color: var(--coffee);
+  font-size: .8rem;
+}
+/* Pastille en verre dépoli, à poser sur une photo ou un fond sombre */
+.chip-glass {
+  background: var(--glass);
+  backdrop-filter: blur(8px);
+  color: var(--white);
+}
+
+/* Planche éditoriale : barre de petits libellés et mot géant en serif,
+   partagés par les sections de l'accueil */
+.edito-section {
+  margin: 0 4%;
+  padding: clamp(4rem, 8vw, 7rem) 0;
+  font-size: .8rem;
+  line-height: 1.45;
+}
+.edito-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  color: var(--ink-muted);
+  font-size: .7rem;
+  text-transform: uppercase;
+}
+.edito-bar span:last-child {
+  text-align: right;
+}
+.edito-title {
+  margin: 0;
+  font-size: clamp(5rem, 25.5vw, 30rem);
+  font-weight: 400;
+  line-height: .9;
+  letter-spacing: -.06em;
+  white-space: nowrap;
+}
+/* Mot géant rogné : il déborde jusqu'aux bords de l'écran et le bas des lettres
+   est coupé. À poser autour d'un .edito-title, dans une .edito-section (marges 4 %) ;
+   la taille du mot se règle au cas par cas pour qu'il déborde un peu */
+.edito-crop {
+  margin: 0 -4vw;
+  overflow: hidden;
+}
+.edito-crop .edito-title {
+  margin: 0 0 -.13em -.09em;
+  line-height: .8;
+}
+.edito-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: clamp(.75rem, 1.5vw, 1.25rem);
+}
+.edito-motto {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.5vw, 4.5rem);
+  line-height: .95;
+  letter-spacing: -.05em;
+}
+/* Petits liens empilés, alignés à droite */
+.edito-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: .3rem;
+  text-align: right;
+}
+.edito-links a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.edito-links a:hover {
+  color: var(--ink-muted);
+}
+@media (max-width: 900px) {
+  .edito-links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: .5rem 1.5rem;
+    align-items: flex-start;
+  }
+  .edito-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .edito-bar span:nth-child(even) {
+    text-align: right;
+  }
+}
+
+/* Accessibilité clavier : contour visible au focus, lien d'évitement */
+:focus-visible {
+  outline: 2px solid var(--olive);
+  outline-offset: 3px;
+}
+main:focus {
+  outline: none;
+}
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 1000;
+  padding: .6rem 1rem;
+  background: var(--coffee);
+  color: #fff;
+}
+.skip-link:focus {
+  top: 1rem;
 }

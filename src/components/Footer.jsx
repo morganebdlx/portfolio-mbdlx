@@ -1,38 +1,50 @@
-import { FaLinkedin, FaGithub } from "react-icons/fa";
-import { ImEnvelop } from "react-icons/im";
-import "./Footer.css";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import ContactModal from "./ContactModal";
-import { useState } from "react";
+import "./Footer.css";
 
 function Footer() {
-   const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
+  const year = new Date().getFullYear();
 
-   return (
-    <footer className="footer">
-      <div className="footer-links">
-        <Link to="/a-propos">À propos</Link>
-        <Link to="/projets">Mes projets</Link>
-        <button className="footer-contact" type="button" onClick={() => setIsOpen(true)}>Contact</button>
-
-        {isOpen && <ContactModal onClose={() => setIsOpen(false)} />}
-
+  return (
+    <footer className="footer edito-section">
+      <div className="edito-bar">
+        <span>Contact</span>
+        <span>Morgane Bourdillon</span>
+        <span>Bordeaux, France</span>
+        <span>© {year}</span>
       </div>
-      <div className="footer-icons">
-        <a href="https://www.linkedin.com/in/morgane-bourdillon-18929042" target="_blank" rel="noopener noreferrer">
-          <FaLinkedin />
-        </a>
-        <a href="https://github.com/morganebdlx" target="_blank" rel="noopener noreferrer">
-          <FaGithub />
-        </a>
-        <a href="mailto:morganebourdillon@gmail.com">
-          <ImEnvelop />
-        </a>
+
+      <button type="button" className="footer-title edito-title" onClick={() => setIsOpen(true)}>
+        Contact
+      </button>
+
+      <div className="footer-bottom edito-grid">
+        <p className="footer-motto edito-motto">Ouverte aux<br />opportunités.</p>
+
+        <nav className="footer-col footer-nav" aria-label="Navigation du pied de page">
+          <span>Pages</span>
+          <Link to="/a-propos">À propos</Link>
+          <Link to="/projets">Projets</Link>
+          <button type="button" onClick={() => setIsOpen(true)}>Contact</button>
+        </nav>
+
+        <div className="footer-col">
+          <span>Réseaux</span>
+          <a href="https://www.linkedin.com/in/morgane-bourdillon-18929042" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/morganebdlx" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+
+        <div className="footer-col footer-mail">
+          <span>Email</span>
+          <a href="mailto:morganebourdillon@gmail.com">morganebourdillon@gmail.com</a>
+        </div>
       </div>
-     
-      <p className="dm-sans">© {new Date().getFullYear()} Morgane Bourdillon</p>
+
+      {isOpen && <ContactModal onClose={() => setIsOpen(false)} />}
     </footer>
   );
-};
+}
 
 export default Footer;
