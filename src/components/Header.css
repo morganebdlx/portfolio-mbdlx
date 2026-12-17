@@ -8,7 +8,7 @@
 .header-content {
   align-items: baseline;
   margin: 0;
-  padding: 2.5rem 7%;
+  padding: 2.5rem 4%;
   color: var(--ink);
 }
 .header-content .nav-menu {
@@ -61,7 +61,7 @@
 @media (max-width: 480px) {
   .header-content {
     align-items: flex-start;
-    padding: 2rem;
+    padding: 2rem 4%;
   }
   .header-content .nav-menu {
     grid-column: 2;

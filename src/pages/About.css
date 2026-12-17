@@ -1,38 +1,203 @@
-.about-page {
-  max-width: 72rem;
-  margin: 0 auto;
-  padding: 9rem 1.5rem 5rem;
+.about-hero {
+  padding-top: clamp(8rem, 12vw, 10rem);
+}
+.about-title {
+  font-size: 30vw;
 }
 
-.about-page section {
-  margin-bottom: 4rem;
+/* Photo, devise et texte d'intro */
+.about-lead {
+  align-items: end;
+  margin-top: clamp(2rem, 4vw, 3rem);
 }
-
-.about-page p {
-  max-width: 42rem;
-  line-height: 1.7;
+.about-photo {
+  grid-column: 1 / span 5;
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: var(--surface-subtle);
 }
-
-.about-lead img {
+.about-photo img {
   display: block;
   width: 100%;
-  max-width: 36rem;
-  height: auto;
-  margin-top: 2rem;
+  height: 100%;
+  object-fit: cover;
+}
+.about-motto {
+  grid-column: 7 / span 3;
+}
+.about-lead-text {
+  grid-column: 10 / span 3;
+}
+.about-lead-text p,
+.about-approach-grid p {
+  margin: 0 0 1rem;
 }
 
-.journey-row {
+/* Séparateur de section, comme les archives */
+.about-divider {
   display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 1.5rem;
-  margin-bottom: 1rem;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  color: var(--ink-muted);
+  font-size: .7rem;
+  text-transform: uppercase;
 }
-
-.journey-row span {
-  min-width: 8rem;
-  color: var(--ink);
-}
-
-.journey-row p {
+.about-divider h2 {
   margin: 0;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: inherit;
+  letter-spacing: -.04em;
+}
+
+.about-journey,
+.about-approach {
+  padding-top: 0;
+}
+
+/* Affiche fixe à gauche, frise qui défile à droite */
+.journey-layout {
+  align-items: start;
+}
+.journey-poster {
+  position: sticky;
+  top: 2rem;
+  grid-column: 1 / span 4;
+  margin: 0;
+}
+/* Image entière, sans recadrage */
+.journey-poster .photo-grain img {
+  height: auto;
+}
+.journey-poster figcaption {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: .15rem 1rem;
+  margin-top: .6rem;
+  padding-top: .6rem;
+  border-top: 1px solid var(--ink);
+}
+.journey-poster figcaption span {
+  grid-row: 1 / span 2;
+  color: var(--ink-muted);
+  font-size: .7rem;
+  text-transform: uppercase;
+}
+.journey-poster figcaption strong {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 400;
+  letter-spacing: -.03em;
+  line-height: 1.1;
+}
+.journey-poster figcaption small {
+  color: var(--ink-muted);
+  font-size: .7rem;
+  text-transform: uppercase;
+}
+
+/* Frise chronologique */
+.journey-list {
+  grid-column: 6 / -1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.journey-row {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: .6rem 1rem;
+  padding: 1.25rem 0 2.5rem;
+  border-top: 1px solid var(--ink);
+}
+.journey-row:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+/* Bascule aérien → web : un espace et un filet épais marquent la reconversion */
+.journey-row[data-sector="Aérien"] + .journey-row[data-sector="Web"] {
+  margin-top: clamp(2rem, 5vw, 4rem);
+  border-top-width: 3px;
+}
+.journey-index,
+.journey-sector {
+  color: var(--ink-muted);
+  font-size: .7rem;
+  text-transform: uppercase;
+}
+.journey-date {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.4vw, 3.2rem);
+  letter-spacing: -.04em;
+  line-height: 1;
+}
+.journey-row p {
+  grid-column: 2 / span 2;
+  max-width: 34rem;
+  margin: 0;
+}
+
+/* Méthode et formation */
+.about-approach-grid {
+  align-items: start;
+  padding-top: 1rem;
+  border-top: 1px solid var(--ink);
+}
+.about-approach-motto {
+  grid-column: 1 / span 4;
+}
+.about-approach-grid p:nth-child(2) {
+  grid-column: 5 / span 3;
+}
+.about-approach-grid p:nth-child(3) {
+  grid-column: 8 / span 3;
+}
+.about-education {
+  grid-column: 11 / span 2;
+  margin: 0;
+}
+.about-education div {
+  margin-bottom: .9rem;
+}
+.about-education dt {
+  color: var(--ink-muted);
+  font-size: .7rem;
+  text-transform: uppercase;
+}
+.about-education dd {
+  margin: 0;
+}
+.about-links {
+  margin-top: clamp(3rem, 6vw, 5rem);
+}
+
+@media (max-width: 900px) {
+  .about-photo,
+  .about-motto,
+  .about-lead-text,
+  .about-approach-motto,
+  .about-approach-grid p:nth-child(2),
+  .about-approach-grid p:nth-child(3),
+  .about-education {
+    grid-column: 1 / -1;
+  }
+  .about-motto,
+  .about-approach-motto {
+    margin: 2rem 0 1.5rem;
+  }
+  .journey-poster {
+    position: static;
+    grid-column: 1 / span 9;
+    margin-bottom: 3rem;
+  }
+  .journey-list {
+    grid-column: 1 / -1;
+  }
 }
