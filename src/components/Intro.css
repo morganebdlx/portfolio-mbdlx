@@ -1,36 +1,24 @@
 .intro-photo {
   margin: 0;
-  overflow: hidden;
   aspect-ratio: 3 / 4;
-  background: var(--surface-subtle);
 }
-.intro-photo img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.intro-photo-face {
+.intro-photo-small {
   grid-column: 1 / span 2;
 }
-.intro-photo-face img {
-  object-position: 44% 30%;
-  transform: scale(2.4);
-  transform-origin: 43% 28%;
+.intro-photo-small img {
+  object-position: 50% 30%;
 }
 .intro-photo-full {
   grid-column: 7 / span 3;
 }
 .intro-photo-full img {
-  object-position: 47% 50%;
+  object-position: 50% 55%;
 }
-.intro-photo-hands {
+.intro-photo-side {
   grid-column: 10 / span 3;
 }
-.intro-photo-hands img {
-  object-position: 55% 60%;
-  transform: scale(2);
-  transform-origin: 56% 64%;
+.intro-photo-side img {
+  object-position: 50% 50%;
 }
 
 .intro-facts {
@@ -76,7 +64,7 @@
 }
 
 @media (max-width: 900px) {
-  .intro-photo-face {
+  .intro-photo-small {
     grid-column: 1 / span 4;
   }
   .intro-facts {
@@ -86,7 +74,7 @@
     grid-column: 1 / span 7;
     margin-top: 1.5rem;
   }
-  .intro-photo-hands {
+  .intro-photo-side {
     grid-column: 8 / -1;
     margin-top: 1.5rem;
   }

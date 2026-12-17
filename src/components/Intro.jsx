@@ -1,6 +1,8 @@
 import "./Intro.css";
 import { Link } from "react-router-dom";
-import portrait from "../assets/images/morgane_paysage_web.jpg";
+import imageAerien from "../assets/images/IMG_2665.JPG";
+import imageWeb from "../assets/images/IMG_2664.JPG";
+import imageQuotidien from "../assets/images/IMG_2666.JPG";
 
 const facts = [
   ["Actuellement", "Alternance · Studio Lab"],
@@ -18,8 +20,8 @@ const Intro = () => (
     </div>
 
     <div className="intro-top edito-grid">
-      <figure className="intro-photo intro-photo-face" aria-hidden="true">
-        <img src={portrait} alt="" />
+      <figure className="intro-photo photo-grain intro-photo-small">
+        <img src={imageAerien} alt="Affiche vintage Air France" />
       </figure>
       <dl className="intro-facts">
         {facts.map(([label, value]) => (
@@ -29,11 +31,11 @@ const Intro = () => (
           </div>
         ))}
       </dl>
-      <figure className="intro-photo intro-photo-full">
-        <img src={portrait} alt="Morgane Bourdillon, accroupie, travaille sur son ordinateur portable" />
+      <figure className="intro-photo photo-grain intro-photo-full">
+        <img src={imageWeb} alt="Ordinateur portable posé sur un fauteuil en velours vert" />
       </figure>
-      <figure className="intro-photo intro-photo-hands" aria-hidden="true">
-        <img src={portrait} alt="" />
+      <figure className="intro-photo photo-grain intro-photo-side">
+        <img src={imageQuotidien} alt="Table avec carnet, téléphone, café et viennoiserie" />
       </figure>
     </div>
 
