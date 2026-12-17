@@ -15,7 +15,7 @@ Mon portfolio de développeuse web : une présentation de mon parcours et une s�
 - [React 19](https://react.dev)
 - [Vite 6](https://vite.dev)
 - [React Router 7](https://reactrouter.com) pour la navigation
-- [React Icons](https://react-icons.github.io/react-icons/) pour les icônes
+- [Lucide](https://lucide.dev) (`lucide-react`) pour les icônes
 - CSS natif, un fichier par composant
 - ESLint pour le lint
 
@@ -43,13 +43,18 @@ Le site est ensuite accessible sur http://localhost:5173.
 
 ```
 src/
-├── assets/       images et vidéos
+├── assets/       images importées dans les composants (portrait, visuels)
 ├── components/   composants (Header, Footer, Hero, Projects…) et leur CSS
 ├── data/         liste des projets (projects.json)
+├── hooks/        hooks partagés (useDialog pour les modales)
 ├── pages/        pages associées aux routes (Home, About, ProjectsPage)
 ├── App.jsx       définition des routes
 ├── main.jsx      point d'entrée
-└── index.css     styles globaux
+└── index.css     design system : variables et classes partagées
+
+public/
+├── images/projects/   visuels des projets (.webp)
+└── video/             vidéos des projets
 ```
 
 ## Ajouter un projet
@@ -63,6 +68,7 @@ Les projets sont dans [src/data/projects.json](src/data/projects.json). Pour en 
   "category": "alternance",
   "type": "Site client · 2026",
   "image": "/images/projects/mon-projet.webp",
+  "video": "/video/mon-projet.mp4",
   "description": "Une ou deux phrases de présentation.",
   "href": "https://exemple.com",
   "tags": ["React", "Vite"],
@@ -78,19 +84,66 @@ Les projets sont dans [src/data/projects.json](src/data/projects.json). Pour en 
 
 - `category` : `personnel`, `alternance`, `stage` ou `formation`
 - `featured: true` : le projet s'affiche aussi sur la page d'accueil
+- `video` : ajoute un bouton « Voir la vidéo » qui l'ouvre dans une modale. Sans `image`, la vidéo sert aussi d'aperçu
+- sans `image` ni `video`, la carte affiche le titre en grand sur fond noir
 - seuls `number`, `title`, `category`, `type` et `description` sont obligatoires
 
 ## Design system
 
-Les couleurs, typos et composants communs sont dans [src/index.css](src/index.css).
+Un style éditorial en noir et blanc, inspiré des magazines : grands titres rognés, grille de 12 colonnes, petites légendes en capitales. Tout ce qui est partagé est dans [src/index.css](src/index.css).
 
-- **Couleurs** : `--olive` (rouge), `--sand`, `--coffee`, `--white`
-- **Typos** : `--font-display` (DM Serif Text) pour les titres, `--font-body` (DM Sans) pour le texte
-- **Coin intercalaire** : `border-radius: var(--corner)` arrondit tout sauf le coin en haut à droite (photos, cartes, modales). `--corner-small` pour les petits éléments
-- **Bouton** : `className="button"`, arrondi café, rouge au survol
-- **Lien** : `className="text-link"`, souligné en rouge
-- **Pastille** : `className="chip"` sur fond sable, `chip chip-glass` en verre dépoli sur une photo
-- **Modale** : fond `--overlay`, ombre `--shadow-modal`
+### Variables
+
+| Variable            | Usage                                                |
+| ------------------- | ---------------------------------------------------- |
+| `--ink`             | Texte, filets et fonds noirs (`#111`)                |
+| `--ink-muted`       | Texte secondaire, légendes (`#6b6b6b`)               |
+| `--white`           | Fond de page                                         |
+| `--line`            | Filets discrets                                      |
+| `--surface-subtle`  | Fond des images pendant le chargement                |
+| `--overlay`         | Fond des modales                                     |
+| `--shadow-modal`    | Ombre des modales                                    |
+| `--font-display`    | DM Serif Text, pour les titres et les accroches      |
+| `--font-body`       | DM Sans, pour le texte                               |
+| `--font-handwritten`| Nothing You Could Do, pour le logo et les labels du hero |
+
+### Classes partagées
+
+| Classe          | Rôle                                                                     |
+| --------------- | ------------------------------------------------------------------------ |
+| `.edito-section`| Section avec les marges du site (4 % de chaque côté)                     |
+| `.edito-bar`    | Barre de 4 légendes en capitales en haut de section (2 colonnes sur mobile) |
+| `.edito-title`  | Mot géant qui occupe toute la largeur                                    |
+| `.edito-crop`   | À placer autour d'un `.edito-title` pour rogner le bas des lettres       |
+| `.edito-grid`   | Grille de 12 colonnes                                                    |
+| `.edito-motto`  | Phrase d'accroche en grand, sur deux lignes                              |
+| `.edito-links`  | Petits liens soulignés, empilés et alignés à droite                      |
+| `.photo-grain`  | Sur le conteneur d'une image : noir et blanc et grain argentique         |
+| `.button`       | Bouton noir, gris au survol                                              |
+| `.text-link`    | Lien souligné                                                            |
+
+Une section type :
+
+```jsx
+<section className="edito-section">
+  <div className="edito-bar">
+    <span>Rubrique</span><span>…</span><span>…</span><span>…</span>
+  </div>
+  <div className="edito-crop">
+    <h2 className="edito-title">Titre</h2>
+  </div>
+  <div className="edito-grid">
+    <p className="edito-motto">Une phrase<br />d'accroche.</p>
+    {/* placer les blocs avec grid-column */}
+  </div>
+</section>
+```
+
+### Responsive
+
+- **900px** : point de bascule principal. Les blocs de la grille passent sur toute la largeur et la barre de légendes passe sur 2 colonnes
+- **480px à 700px** : ajustements pour mobile (header, hero, fenêtres modales)
+- Les tailles de texte s'adaptent avec `clamp()` et `vw`, sans palier
 
 ## Déploiement
 

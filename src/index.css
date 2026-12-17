@@ -146,6 +146,10 @@ button {
   .edito-bar span:nth-child(even) {
     text-align: right;
   }
+  /* Liens plus faciles à toucher */
+  .edito-links a {
+    padding: .35rem 0;
+  }
 }
 
 /* Photo noir et blanc avec grain argentique */

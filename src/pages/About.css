@@ -188,9 +188,15 @@
   .about-education {
     grid-column: 1 / -1;
   }
-  .about-motto,
-  .about-approach-motto {
+  .about-lead .about-motto,
+  .about-approach-grid .about-approach-motto {
     margin: 2rem 0 1.5rem;
+  }
+  .about-approach-grid .about-approach-motto {
+    margin-top: 0;
+  }
+  .about-education {
+    margin-top: 1rem;
   }
   .journey-poster {
     position: static;

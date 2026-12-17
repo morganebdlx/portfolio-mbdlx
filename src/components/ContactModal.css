@@ -172,6 +172,17 @@
   }
 }
 
+/* Téléphone à l'horizontale : la carte suit la hauteur de l'écran */
+@media (max-height: 560px) {
+  .contact-card {
+    aspect-ratio: auto;
+    height: 90svh;
+  }
+  .contact-page {
+    overflow-y: auto;
+  }
+}
+
 @media (max-width: 500px) {
   .contact-card {
     aspect-ratio: 2 / 3;

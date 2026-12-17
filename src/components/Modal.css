@@ -42,6 +42,15 @@
   font-size: 1.5rem;
   letter-spacing: normal;
 }
+@media (max-width: 500px) {
+  .modal-overlay {
+    padding: 1rem;
+  }
+  .modal-content,
+  .modal-content.modal-video {
+    padding: 2.75rem 1rem 1rem;
+  }
+}
 .modal-video video {
   display: block;
   width: 100%;

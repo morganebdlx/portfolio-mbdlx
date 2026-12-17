@@ -107,7 +107,12 @@
   }
   .archive-index a {
     display: inline-block;
-    margin-right: 1.5rem;
+    margin-right: 1.25rem;
+    padding: .35rem 0;
+    font-size: 1rem;
+  }
+  .archive-index-group > span {
+    margin-top: 1rem;
   }
   .archive-divider {
     margin-top: 4rem;
