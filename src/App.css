@@ -3,7 +3,7 @@
 }
 h1, h2, h3, h4, h5, h6 {
   margin-top: 0;
-  color: var(--coffee);
+  color: var(--ink);
   font-family: var(--font-display);
   font-weight: 300;
   line-height: 1.04;
@@ -11,7 +11,7 @@ h1, h2, h3, h4, h5, h6 {
 p {
   margin-top: 0;
 }
-body, body .intro, body .projects-section, body .stack-banner, body .footer, body .modal-content {
+body {
   background-color: var(--white);
 }
 .projects-kicker {

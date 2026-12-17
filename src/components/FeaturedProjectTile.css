@@ -1,8 +1,7 @@
-/* Tuile projet en planche éditoriale : image à coins droits, légende en petits blocs */
 .featured-tile {
   display: block;
   min-width: 0;
-  color: var(--coffee);
+  color: var(--ink);
   text-decoration: none;
 }
 .featured-tile img, .featured-tile video {
@@ -14,7 +13,7 @@
   filter: grayscale(1);
   transition: filter .3s ease;
 }
-/* Noir et blanc comme le reste de la page, la couleur revient au survol */
+/* La couleur revient au survol */
 .featured-tile:hover img, .featured-tile:hover video,
 .featured-tile:focus-visible img, .featured-tile:focus-visible video {
   filter: none;
@@ -25,7 +24,7 @@
   align-items: baseline;
   gap: .15rem 1rem;
   padding-top: .6rem;
-  border-top: 1px solid var(--coffee);
+  border-top: 1px solid var(--ink);
   margin-top: .6rem;
 }
 .featured-tile-number {
@@ -53,7 +52,7 @@
   flex-direction: column;
   justify-content: flex-end;
   overflow: hidden;
-  background: var(--coffee);
+  background: var(--ink);
   color: var(--white);
   font-family: var(--font-display);
   font-size: clamp(1.5rem, 2.5vw, 2.6rem);

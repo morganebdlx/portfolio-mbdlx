@@ -11,7 +11,6 @@
   position: relative;
   width: min(100%, 32rem);
   padding: 2.5rem;
-  border-radius: var(--corner);
   background: var(--white);
   box-shadow: var(--shadow-modal);
 }
@@ -28,7 +27,7 @@
   padding: .4rem;
   border: 0;
   background: none;
-  color: var(--coffee);
+  color: var(--ink);
   cursor: pointer;
 }
 .close-btn:hover {
@@ -47,6 +46,5 @@
   display: block;
   width: 100%;
   max-height: 70svh;
-  border-radius: var(--radius-small);
-  background: var(--coffee);
+  background: var(--ink);
 }

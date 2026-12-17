@@ -1,17 +1,15 @@
-/* Pied de page en planche éditoriale : barre, mot géant cliquable, petits blocs */
 .footer {
-  border-top: 1px solid var(--coffee);
-  color: var(--coffee);
+  border-top: 1px solid var(--ink);
+  color: var(--ink);
 }
 
-/* Le mot géant ouvre la modale de contact */
 .footer-title {
   display: block;
   margin-left: -0.04em;
   padding: 0;
   border: 0;
   background: none;
-  color: var(--coffee);
+  color: var(--ink);
   font-family: var(--font-display);
   text-align: left;
   cursor: pointer;

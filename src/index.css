@@ -1,30 +1,18 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Text:ital@0;1&family=Nothing+You+Could+Do&display=swap');
 :root {
-  /* Palette monochrome : encre, gris et blanc cassé (les noms des variables sont historiques) */
-  --olive: #111111;
-  --sand: #ecebe7;
-  --coffee: #111111;
+  --ink: #111111;
   --white: #ffffff;
   --ink-muted: #6b6b6b;
   --line: rgba(17, 17, 17, 0.16);
   --surface-subtle: #ecebe7;
   --overlay: rgba(17, 17, 17, .85);
-  --glass: rgba(255, 255, 255, .12);
   --shadow-modal: 0 1.5rem 3rem rgba(17, 17, 17, .25);
 
-  /* Coins droits partout, dans l'esprit éditorial */
-  --radius: 0;
-  --radius-small: 0;
-  --corner: 0;
-  --corner-small: 0;
   --font-display: "DM Serif Text", Georgia, serif;
   --font-body: "DM Sans", Arial, sans-serif;
   --font-handwritten: "Nothing You Could Do", cursive;
 }
 
-.font-handwritten {
-  font-family: var(--font-handwritten);
-}
 * {
   box-sizing: border-box;
 }
@@ -35,7 +23,7 @@ body {
   min-width: 320px;
   margin: 0;
   background: var(--white);
-  color: var(--coffee);
+  color: var(--ink);
   font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.2;
@@ -50,32 +38,28 @@ button {
   font: inherit;
 }
 ::selection {
-  background: var(--olive);
+  background: var(--ink);
   color: var(--white);
 }
-
-/* ---------- Composants du design system ---------- */
 
 /* Lien texte souligné */
 .text-link {
   color: inherit;
   text-decoration: underline;
-  text-decoration-color: var(--olive);
   text-underline-offset: 4px;
 }
 .text-link:hover {
-  color: var(--olive);
+  color: var(--ink);
 }
 
-/* Bouton arrondi noir, gris au survol */
+/* Bouton noir, gris au survol */
 .button {
   display: inline-flex;
   align-items: center;
   gap: .4rem;
   padding: .8rem 1.5rem;
   border: 0;
-  border-radius: 0;
-  background: var(--coffee);
+  background: var(--ink);
   color: var(--white);
   font-size: .95rem;
   text-decoration: none;
@@ -86,24 +70,7 @@ button {
   background: var(--ink-muted);
 }
 
-/* Pastille (tags, infos courtes) */
-.chip {
-  display: inline-block;
-  padding: .35rem .8rem;
-  border-radius: 0;
-  background: var(--sand);
-  color: var(--coffee);
-  font-size: .8rem;
-}
-/* Pastille en verre dépoli, à poser sur une photo ou un fond sombre */
-.chip-glass {
-  background: var(--glass);
-  backdrop-filter: blur(8px);
-  color: var(--white);
-}
-
-/* Planche éditoriale : barre de petits libellés et mot géant en serif,
-   partagés par les sections de l'accueil */
+/* Planche éditoriale, partagée par les sections */
 .edito-section {
   margin: 0 4%;
   padding: clamp(4rem, 8vw, 7rem) 0;
@@ -130,9 +97,7 @@ button {
   letter-spacing: -.06em;
   white-space: nowrap;
 }
-/* Mot géant rogné : il déborde jusqu'aux bords de l'écran et le bas des lettres
-   est coupé. À poser autour d'un .edito-title, dans une .edito-section (marges 4 %) ;
-   la taille du mot se règle au cas par cas pour qu'il déborde un peu */
+/* Mot géant rogné : déborde de l'écran, le bas des lettres est coupé */
 .edito-crop {
   margin: 0 -4vw;
   overflow: hidden;
@@ -183,9 +148,9 @@ button {
   }
 }
 
-/* Accessibilité clavier : contour visible au focus, lien d'évitement */
+/* Focus clavier et lien d'évitement */
 :focus-visible {
-  outline: 2px solid var(--olive);
+  outline: 2px solid var(--ink);
   outline-offset: 3px;
 }
 main:focus {
@@ -197,7 +162,7 @@ main:focus {
   left: 1rem;
   z-index: 1000;
   padding: .6rem 1rem;
-  background: var(--coffee);
+  background: var(--ink);
   color: #fff;
 }
 .skip-link:focus {
