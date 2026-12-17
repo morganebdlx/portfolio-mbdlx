@@ -58,21 +58,37 @@
   text-decoration: underline;
 }
 
-@media (max-width: 480px) {
+/* Logo à gauche, nav à droite : la nav prend toute la place restante */
+@media (max-width: 900px) {
   .header-content {
-    align-items: flex-start;
-    padding: 2rem 4%;
+    grid-template-columns: auto minmax(0, 1fr);
   }
   .header-content .nav-menu {
     grid-column: 2;
   }
   .logo-content {
     grid-column: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-content {
+    align-items: flex-start;
+    padding: 1.5rem 4%;
+  }
+  .logo-content {
     max-width: 7rem;
-    line-height: 1.2;
+    font-size: 1.6rem;
+    line-height: 1.1;
     white-space: normal;
   }
   .nav-menu ul {
-    gap: 0.75rem;
+    flex-wrap: nowrap;
+    gap: 1rem;
+  }
+  /* Zone tactile plus confortable */
+  .nav-menu a,
+  .nav-menu button {
+    padding: .5rem 0;
   }
 }
