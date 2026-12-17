@@ -2,8 +2,8 @@ import { useEffect, useRef } from "react";
 
 const FOCUSABLE = 'a[href], button:not([disabled]), input, select, textarea, video[controls], [tabindex]:not([tabindex="-1"])';
 
-// Modale accessible au clavier : focus placé dedans à l'ouverture, Tab qui reste
-// à l'intérieur, Echap pour fermer, et focus rendu au bouton d'origine à la fermeture.
+// Focus dans la modale à l'ouverture, Tab piégé dedans, Échap pour fermer,
+// focus rendu au bouton d'origine à la fermeture.
 export default function useDialog(onClose) {
   const ref = useRef(null);
   const onCloseRef = useRef(onClose);

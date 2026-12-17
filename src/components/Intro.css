@@ -1,12 +1,3 @@
-.projects-heading h2 em {
-  color: var(--olive);
-  font-weight: 400;
-}
-
-/* À propos (accueil), planche éditoriale :
-   barre de petits libellés, photos en haut, mot géant qui chevauche les photos,
-   puis petits blocs de texte répartis sur la grille */
-/* Photos : trois cadrages du même portrait */
 .intro-photo {
   margin: 0;
   overflow: hidden;
@@ -58,7 +49,6 @@
   margin: 0;
 }
 
-/* Mot géant en serif, posé à cheval sur le bas des photos */
 .intro-title {
   position: relative;
   z-index: 1;

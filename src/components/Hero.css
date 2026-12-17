@@ -2,11 +2,9 @@
   position: relative;
   min-height: min(880px, 100svh);
   margin: 1rem 4% 4rem;
-  border-radius: var(--corner);
   overflow: hidden;
 }
 
-/* h1 de l'accueil, dans la barre du bas : même rendu que les autres libellés */
 .hero-location {
   margin: 0;
   font: inherit;
@@ -58,7 +56,6 @@
   right: 25%;
 }
 
-/* Barre de libellés en pied de photo, même grille que les sections (.edito-bar) */
 .hero-bar {
   position: absolute;
   z-index: 1;
@@ -67,13 +64,13 @@
   left: 3%;
   margin: 0;
   padding-top: .7rem;
-  border-top: 1px solid var(--coffee);
-  color: var(--coffee);
+  border-top: 1px solid var(--ink);
+  color: var(--ink);
 }
 
 .hero-label span {
   display: block;
-  color: var(--olive);
+  color: var(--ink);
   text-align: center;
 }
 
