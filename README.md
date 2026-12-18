@@ -2,6 +2,8 @@
 
 Mon portfolio de développeuse web : une présentation de mon parcours et une sélection de projets réalisés en formation et en entreprise.
 
+**Site en ligne : [atelier-sureau.netlify.app](https://atelier-sureau.netlify.app)**
+
 ## Pages
 
 | Route        | Contenu                                                        |
@@ -88,6 +90,27 @@ Les projets sont dans [src/data/projects.json](src/data/projects.json). Pour en 
 - sans `image` ni `video`, la carte affiche le titre en grand sur fond noir
 - seuls `number`, `title`, `category`, `type` et `description` sont obligatoires
 
+## Processus de création
+
+Le design est parti de planches d'inspiration repérées en ligne. Ce sont des références, pas mes créations.
+
+### 1. Premières pistes : éditorial en couleur (27 novembre 2026)
+
+Typographie à empattements en très grand, photos de mode, mise en page de magazine, avec des tons rouges et rosés et quelques touches manuscrites.
+
+| | |
+| --- | --- |
+| ![Grandes lettres SOUL réparties sur quatre colonnes](docs/processus/01-soul.png) | ![Classeur « Work / Archive » avec titres serif et manuscrits](docs/processus/02-work-archive.png) |
+| ![Portrait noir et blanc entouré d'annotations manuscrites](docs/processus/03-portrait-manuscrit.png) | ![Planches éditoriales rouge et crème](docs/processus/04-editorial-rouge.png) |
+
+### 2. Direction retenue : noir et blanc (4 décembre 2026)
+
+J'ai gardé l'esprit magazine en abandonnant la couleur : noir et blanc, mots géants rognés, grille stricte et petites légendes en capitales. C'est la base du design system ci-dessous.
+
+| | |
+| --- | --- |
+| ![Planches « Proposal », « Case study » et « Work examples »](docs/processus/05-proposal.png) | ![Planches « Archive » et « Timeless » en noir et blanc](docs/processus/06-archive-timeless.png) |
+
 ## Design system
 
 Un style éditorial en noir et blanc, inspiré des magazines : grands titres rognés, grille de 12 colonnes, petites légendes en capitales. Tout ce qui est partagé est dans [src/index.css](src/index.css).
@@ -146,6 +169,8 @@ Une section type :
 - Les tailles de texte s'adaptent avec `clamp()` et `vw`, sans palier
 
 ## Déploiement
+
+Le site est hébergé sur Netlify : [atelier-sureau.netlify.app](https://atelier-sureau.netlify.app). Chaque pull request génère aussi une prévisualisation.
 
 `npm run build` génère un site statique dans `dist/`, à déposer sur l'hébergement.
 
