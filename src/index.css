@@ -126,11 +126,21 @@ button {
   gap: .3rem;
   text-align: right;
 }
-.edito-links a {
+.edito-links a,
+.edito-links button {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-.edito-links a:hover {
+.edito-links button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.edito-links a:hover,
+.edito-links button:hover {
   color: var(--ink-muted);
 }
 @media (max-width: 900px) {
@@ -147,7 +157,8 @@ button {
     text-align: right;
   }
   /* Liens plus faciles à toucher */
-  .edito-links a {
+  .edito-links a,
+  .edito-links button {
     padding: .35rem 0;
   }
 }

@@ -32,8 +32,6 @@ function Home() {
         </div>
 
         <div className="home-projects-bottom edito-grid">
-          <p className="home-projects-motto edito-motto">Projets<br />sélectionnés.</p>
-          <p className="home-projects-text">Une sélection de projets web, réalisés en formation et en entreprise.</p>
           <div className="home-projects-links edito-links">
             <Link to="/projets">Tous les projets</Link>
           </div>
