@@ -1,4 +1,6 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
+import ContactModal from "../components/ContactModal";
 import Photo from "../assets/images/morgane_paysage_web.jpg";
 import ImageAerien from "../assets/images/IMG_2665.JPG";
 import "./About.css";
@@ -18,6 +20,8 @@ const education = [
 ];
 
 export default function About() {
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
     <div className="about-page">
       <section className="about-hero edito-section" aria-labelledby="about-title">
@@ -93,9 +97,11 @@ export default function About() {
         </div>
         <div className="about-links edito-links">
           <Link to="/projets">Voir mes projets</Link>
-          <a href="mailto:morganebourdillon@gmail.com">Me contacter</a>
+          <button type="button" onClick={() => setIsOpen(true)}>Me contacter</button>
         </div>
       </section>
+
+      {isOpen && <ContactModal onClose={() => setIsOpen(false)} />}
     </div>
   );
 }

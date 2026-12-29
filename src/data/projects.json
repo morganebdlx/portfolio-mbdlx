@@ -61,8 +61,7 @@
       "Réalisations": "Page d’accueil avec vidéo en hero et version mobile dédiée, pages formations, clubs, contact et articles, pré-checkout avec acompte de 50 %, espace client avec les formations suivies et les dates de session, formulaire de demande, newsletter et pop-up événement.",
       "Compétences": "Shopify Hydrogen et Storefront API, React Router 7 en routage manuel, intégration responsive à partir de maquettes, SEO (sitemap, Open Graph, canonical), reCAPTCHA et Content Security Policy.",
       "Perspectives": "Ouvrir le module Mastery, annoncé comme bientôt disponible, et remettre en ligne la pop-up événement."
-    },
-    "featured": true
+    }
   },
   {
     "number": "08",
@@ -127,8 +126,7 @@
       "Réalisations": "Menu mobile, badges produits pilotés par metafields, refonte de la page La Maison, version anglaise complète (URL, traductions, parcours compte), diagnostic de peau, balises canonical et meta descriptions bilingues, chat en ligne Tawk.to.",
       "Compétences": "Shopify Hydrogen, internationalisation français et anglais, metafields Shopify, Tailwind CSS v4, SEO multilingue, Content Security Policy, travail en pull requests avec l’équipe.",
       "Perspectives": "Enrichir les contenus de la version anglaise et suivre le référencement des deux langues."
-    },
-    "featured": true
+    }
   },
   {
     "number": "02",
@@ -156,7 +154,9 @@
     "title": "Nina Carducci",
     "category": "formation",
     "type": "Formation · SEO et performance",
+    "image": "/images/projects/nina.png",
     "description": "Optimisation du site d’une photographe bordelaise : audit, correction de la galerie et amélioration du référencement, de la performance et de l’accessibilité.",
+    "href": "https://ninacarducci.github.io/",
     "tags": [
       "HTML",
       "CSS",
@@ -169,13 +169,15 @@
       "Réalisations": "Audit Lighthouse, minification, structure sémantique, contrastes et données structurées testées dans les résultats enrichis de Google. Scores Lighthouse après optimisation : performance 99, accessibilité 91, bonnes pratiques 100 et SEO 100.",
       "Compétences": "Images WebP, chargement différé, minification, métadonnées et données structurées JSON-LD.",
       "Perspectives": "Améliorer encore l’accessibilité et remplacer jQuery par du JavaScript natif."
-    }
+    },
+    "featured": true
   },
   {
     "number": "03",
-    "title": "Kaza",
+    "title": "Kasa",
     "category": "formation",
     "type": "Formation · Application React",
+    "image": "/images/projects/kasa.png",
     "description": "Une plateforme de location entre particuliers développée en React à partir de maquettes Figma, sur desktop et mobile.",
     "tags": [
       "React",
@@ -188,7 +190,8 @@
       "Réalisations": "Une navigation sans rechargement et une interface adaptée aux différents écrans.",
       "Compétences": "Découpage en composants, routes dynamiques, page 404 et gestion de l’état local avec les hooks React.",
       "Perspectives": "Remplacer le fichier JSON par une API, ajouter des tests unitaires et réaliser un audit d’accessibilité."
-    }
+    },
+    "featured": true
   },
   {
     "number": "01",
